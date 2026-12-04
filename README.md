@@ -1,5 +1,7 @@
 # 🚀 BLAST Math Academy
 
+**Live app:** <https://nikisidirop-lab.github.io/blast-math-academy/>
+
 A colourful, kid-friendly maths practice app with **62 original Kangaroo-style puzzles**:
 two grade bands (Grades 1 & 2, Grades 3 & 4) × three point levels (3, 4 and 5 points) × ten problems each,
 plus one big **Super Challenge** per band (worth 10 points, with its own picture).
