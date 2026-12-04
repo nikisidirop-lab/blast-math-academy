@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLAST Math Academy — Kangaroo-style maths challenge</title>
+<meta name="description" content="Sixty-two playful Kangaroo-style maths problems for grades 1–2 and 3–4, sorted into 3, 4 and 5 point missions plus a Super Challenge, each with its own colourful picture.">
+<meta name="theme-color" content="#5b3cc4">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="sky" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <span class="float f1">★</span><span class="float f2">●</span><span class="float f3">▲</span>
+  <span class="float f4">✦</span><span class="float f5">■</span><span class="float f6">★</span>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="#" id="brandLink">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><path d="M24 4c7 0 12 5.5 12 13v10l6 9H6l6-9V17C12 9.5 17 4 24 4z" fill="#ffd43b" stroke="#2b2350" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="19" r="5" fill="#4dabf7" stroke="#2b2350" stroke-width="2.5"/><path d="M17 36l-4 8M31 36l4 8" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-text">BLAST <em>Math Academy</em></span>
+  </a>
+  <button class="chip-btn" id="soundBtn" type="button" aria-pressed="true" title="Toggle sounds">
+    <span aria-hidden="true">🔊</span><span class="chip-label">Sound</span>
+  </button>
+</header>
+
+<main id="app">
+
+  <!-- ══════════ HOME ══════════ -->
+  <section class="screen" id="screen-home">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Kangaroo-style brain teasers</p>
+        <h1>Think fast.<br><span class="hl">Blast off.</span></h1>
+        <p class="lede">Sixty-two colourful puzzles, sorted into <strong>3</strong>, <strong>4</strong> and <strong>5</strong> point missions — then one monster <strong>Super Challenge</strong>.</p>
+        <div class="hero-stats">
+          <div class="stat"><b>62</b><span>problems</span></div>
+          <div class="stat"><b>2</b><span>grade bands</span></div>
+          <div class="stat"><b>8</b><span>missions</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 320 320">
+          <circle cx="160" cy="160" r="132" fill="#fff" opacity=".55"/>
+          <circle cx="160" cy="160" r="104" fill="#efe6ff"/>
+          <g transform="rotate(-12 160 160)">
+            <path d="M160 42c26 0 44 20 44 46v66l24 40H92l24-40V88c0-26 18-46 44-46z" fill="#fff" stroke="#2b2350" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M116 124h88v30h-88z" fill="#4dabf7" opacity=".25"/>
+            <circle cx="160" cy="104" r="26" fill="#a5d8ff" stroke="#2b2350" stroke-width="6"/>
+            <circle cx="160" cy="104" r="12" fill="#4dabf7" stroke="#2b2350" stroke-width="4"/>
+            <path d="M116 154l-34 26 34 6zM204 154l34 26-34 6z" fill="#ff6b6b" stroke="#2b2350" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M136 196h48l-8 18h-32z" fill="#ffa94d" stroke="#2b2350" stroke-width="5" stroke-linejoin="round"/>
+          </g>
+          <path d="M148 228q12 34 12 52 0-18 12-52z" fill="#ffd43b" stroke="#2b2350" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M160 236q6 20 6 34 0-14 6-34z" fill="#ff8787"/>
+          <g fill="#ffd43b" stroke="#2b2350" stroke-width="4" stroke-linejoin="round">
+            <path d="M64 84l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+            <path d="M254 216l5 11 11 5-11 5-5 11-5-11-11-5 11-5z"/>
+          </g>
+          <circle cx="262" cy="84" r="9" fill="#38d9a9" stroke="#2b2350" stroke-width="4"/>
+          <circle cx="58" cy="206" r="7" fill="#f783ac" stroke="#2b2350" stroke-width="4"/>
+        </svg>
+      </div>
+    </div>
+
+    <h2 class="section-title">Pick your crew</h2>
+    <div class="band-grid">
+      <button class="band-card band-a" data-band="12" type="button">
+        <span class="band-badge">Grades 1 &amp; 2</span>
+        <svg class="band-art" viewBox="0 0 200 140" aria-hidden="true">
+          <rect x="16" y="66" width="46" height="46" rx="10" fill="#ffd43b" stroke="#2b2350" stroke-width="4"/>
+          <rect x="72" y="40" width="46" height="72" rx="10" fill="#38d9a9" stroke="#2b2350" stroke-width="4"/>
+          <rect x="128" y="54" width="46" height="58" rx="10" fill="#f783ac" stroke="#2b2350" stroke-width="4"/>
+          <circle cx="39" cy="89" r="5" fill="#2b2350"/><circle cx="95" cy="76" r="5" fill="#2b2350"/><circle cx="151" cy="83" r="5" fill="#2b2350"/>
+          <path d="M30 112h140" stroke="#2b2350" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+        <span class="band-desc">Counting, shapes, patterns and first puzzles.</span>
+        <span class="band-go">Enter <span aria-hidden="true">→</span></span>
+      </button>
+
+      <button class="band-card band-b" data-band="34" type="button">
+        <span class="band-badge">Grades 3 &amp; 4</span>
+        <svg class="band-art" viewBox="0 0 200 140" aria-hidden="true">
+          <circle cx="100" cy="70" r="46" fill="#ffd43b" stroke="#2b2350" stroke-width="4"/>
+          <path d="M100 24v92M56 70h88" stroke="#2b2350" stroke-width="3" opacity=".35"/>
+          <path d="M100 70 L146 70 A46 46 0 0 1 132 102 Z" fill="#ff8787" stroke="#2b2350" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="84" cy="56" r="7" fill="#ff6b6b" stroke="#2b2350" stroke-width="3"/>
+          <circle cx="112" cy="48" r="7" fill="#ff6b6b" stroke="#2b2350" stroke-width="3"/>
+          <circle cx="96" cy="88" r="7" fill="#ff6b6b" stroke="#2b2350" stroke-width="3"/>
+        </svg>
+        <span class="band-desc">Fractions, fractions of time, logic and clever shortcuts.</span>
+        <span class="band-go">Enter <span aria-hidden="true">→</span></span>
+      </button>
+    </div>
+
+    <div class="how">
+      <h3>How it works</h3>
+      <ol>
+        <li><b>3 points</b> warm-ups to get going</li>
+        <li><b>4 points</b> to stretch your brain</li>
+        <li><b>5 points</b> for champion thinking</li>
+      </ol>
+      <p class="tiny">Ten problems in every level. Hints are free — just try your best!</p>
+    </div>
+  </section>
+
+  <!-- ══════════ LEVELS ══════════ -->
+  <section class="screen" id="screen-levels" hidden>
+    <button class="back-btn" data-go="home" type="button"><span aria-hidden="true">←</span> All crews</button>
+    <div class="levels-head">
+      <h1 id="levelsTitle">Grades 1 &amp; 2</h1>
+      <p id="levelsSub">Three missions of ten puzzles, plus a Super Challenge.</p>
+    </div>
+    <div class="level-grid" id="levelGrid"></div>
+  </section>
+
+  <!-- ══════════ QUIZ ══════════ -->
+  <section class="screen" id="screen-quiz" hidden>
+    <div class="quiz-bar">
+      <button class="back-btn" data-go="levels" type="button"><span aria-hidden="true">←</span> Levels</button>
+      <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="progressBar">
+        <span class="progress-fill" id="progressFill"></span>
+      </div>
+      <div class="score-pill"><span aria-hidden="true">⭐</span> <b id="scoreNow">0</b> pts</div>
+    </div>
+
+    <article class="q-card" id="qCard">
+      <div class="q-meta">
+        <span class="pill pill-tier" id="qTier">3 points</span>
+        <span class="pill pill-count" id="qCount">Question 1 of 10</span>
+      </div>
+      <div class="q-body">
+        <div class="sketch" id="qSketch" aria-hidden="true"></div>
+        <div class="q-text">
+          <h2 id="qPrompt"></h2>
+          <div class="choices" id="qChoices"></div>
+          <div class="q-tools">
+            <button class="hint-btn" id="hintBtn" type="button"><span aria-hidden="true">💡</span> Need a hint?</button>
+            <span class="streak" id="streak" hidden></span>
+          </div>
+          <p class="hint" id="qHint" hidden></p>
+        </div>
+      </div>
+      <div class="feedback" id="feedback" hidden></div>
+      <div class="q-foot">
+        <button class="btn btn-primary" id="nextBtn" type="button" hidden>Next <span aria-hidden="true">→</span></button>
+      </div>
+    </article>
+  </section>
+
+  <!-- ══════════ RESULTS ══════════ -->
+  <section class="screen" id="screen-results" hidden>
+    <div class="result-card">
+      <div class="stars" id="resultStars" aria-hidden="true"></div>
+      <h1 id="resultTitle">Great blast!</h1>
+      <p class="result-score" id="resultScore"></p>
+      <p class="result-msg" id="resultMsg"></p>
+      <div class="result-track" id="resultTrack"></div>
+      <div class="result-actions">
+        <button class="btn btn-primary" id="retryBtn" type="button">Play again</button>
+        <button class="btn btn-ghost" data-go="levels" type="button">Other levels</button>
+        <button class="btn btn-ghost" data-go="home" type="button">Home</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <p>BLAST Math Academy · original puzzles inspired by Kangaroo-style competitions</p>
+</footer>
+
+<div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+
+<script src="assets/js/sketches-base.js"></script>
+<script src="assets/js/sketches-12a.js"></script>
+<script src="assets/js/sketches-12b.js"></script>
+<script src="assets/js/sketches-34a.js"></script>
+<script src="assets/js/sketches-34b.js"></script>
+<script src="assets/js/sketches-super.js"></script>
+<script src="assets/js/problems-12.js"></script>
+<script src="assets/js/problems-34.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
